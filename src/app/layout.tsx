@@ -9,7 +9,7 @@ import "@fontsource/jetbrains-mono/400.css";
 import "@fontsource/jetbrains-mono/500.css";
 import "./globals.css";
 
-const siteUrl = "https://fahad-portfolio.vercel.app"; // update after deployment
+const siteUrl = "https://fahad-portfolio-nu.vercel.app/"; // update after deployment
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
