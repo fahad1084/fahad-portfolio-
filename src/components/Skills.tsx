@@ -50,10 +50,10 @@ export default function Skills() {
             return (
               <div
                 key={skill.name}
-                className={`rounded-xl flex flex-col items-center justify-center gap-2 text-center transition-all duration-300 hover:-translate-y-0.5 group ${
+                className={`rounded-xl flex items-center justify-center text-center transition-all duration-300 hover:-translate-y-0.5 group ${
                   skill.featured
-                    ? "col-span-2 row-span-2 md:col-span-2 md:row-span-2 bg-accent-soft border border-accent/40 hover:border-accent"
-                    : "col-span-1 row-span-1 glass-panel hover:border-accent/40"
+                    ? "col-span-3 row-span-1 md:col-span-2 md:row-span-2 flex-row md:flex-col gap-3 md:gap-2 bg-accent-soft border border-accent/40 hover:border-accent"
+                    : "col-span-1 row-span-1 flex-col gap-2 glass-panel hover:border-accent/40"
                 }`}
               >
                 {Icon && (

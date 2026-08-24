@@ -9,7 +9,7 @@ import "@fontsource/jetbrains-mono/400.css";
 import "@fontsource/jetbrains-mono/500.css";
 import "./globals.css";
 
-const siteUrl = "https://fahad-portfolio-nu.vercel.app/"; // update after deployment
+const siteUrl = "https://fahad-portfolio-nu.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s | Muhammad Fahad Noor",
   },
   description:
-    "Portfolio of Muhammad Fahad Noor — Flutter & frontend developer, final year CS student at Air University Islamabad building Vertex Flow, an automated ML platform.",
+    "Portfolio of Muhammad Fahad Noor; Flutter & frontend developer, final year CS student at Air University Islamabad building Vertex Flow, an automated ML platform.",
   keywords: [
     "Muhammad Fahad Noor",
     "Flutter developer",
