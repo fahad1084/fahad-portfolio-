@@ -138,7 +138,7 @@ export const skills: Skill[] = [
 
 export const socials = [
   { label: "GitHub", url: "https://github.com/fahad1084", icon: "SiGithub" },
-  { label: "LinkedIn", url: "https://www.linkedin.com/in/muhammad-fahad-noor-831651367", icon: "FaLinkedin" },
+  { label: "LinkedIn", url: "https://www.linkedin.com/in/muhammad-fahad-noor", icon: "FaLinkedin" },
   { label: "Discord", url: "https://discordapp.com/users/1316392403476680728", icon: "SiDiscord" },
   { label: "Reddit", url: "https://www.reddit.com/u/Mysterious_Dot_1084/s/VfWUL1R9On", icon: "SiReddit" },
 ];
