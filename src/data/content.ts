@@ -137,10 +137,10 @@ export const skills: Skill[] = [
 ];
 
 export const socials = [
-  { label: "GitHub", url: "https://github.com/fahad1084" },
-  { label: "LinkedIn", url: "https://www.linkedin.com/in/muhammad-fahad-noor" },
-  { label: "Discord", url: "https://discordapp.com/users/1316392403476680728" },
-  { label: "Reddit", url: "https://www.reddit.com/u/Mysterious_Dot_1084/s/VfWUL1R9On" },
+  { label: "GitHub", url: "https://github.com/fahad1084", icon: "SiGithub" },
+  { label: "LinkedIn", url: "https://www.linkedin.com/in/muhammad-fahad-noor-831651367", icon: "FaLinkedin" },
+  { label: "Discord", url: "https://discordapp.com/users/1316392403476680728", icon: "SiDiscord" },
+  { label: "Reddit", url: "https://www.reddit.com/u/Mysterious_Dot_1084/s/VfWUL1R9On", icon: "SiReddit" },
 ];
 
-export const resumeUrl = "https://fahad1084.github.io/portfolio-website/cv.pdf";
+export const resumeUrl = "/resume.pdf";

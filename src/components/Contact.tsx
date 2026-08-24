@@ -1,7 +1,17 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { SiGithub, SiDiscord, SiReddit } from "react-icons/si";
+import { FaLinkedin } from "react-icons/fa";
+import type { IconType } from "react-icons";
 import { resumeUrl, socials } from "@/data/content";
+
+const socialIconMap: Record<string, IconType> = {
+  SiGithub,
+  FaLinkedin,
+  SiDiscord,
+  SiReddit,
+};
 
 const FORM_ENDPOINT = "https://formspree.io/f/xaewzlpo";
 
@@ -62,17 +72,21 @@ export default function Contact() {
             </a>
 
             <div className="flex flex-wrap gap-4">
-              {socials.map((s) => (
-                <a
-                  key={s.label}
-                  href={s.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-mono text-xs uppercase tracking-widest text-text-dim hover:text-accent transition-colors"
-                >
-                  {s.label}
-                </a>
-              ))}
+              {socials.map((s) => {
+                const Icon = socialIconMap[s.icon];
+                return (
+                  <a
+                    key={s.label}
+                    href={s.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-widest text-text-dim hover:text-accent transition-colors"
+                  >
+                    {Icon && <Icon className="w-4 h-4" />}
+                    {s.label}
+                  </a>
+                );
+              })}
             </div>
           </div>
 
