@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { SiGithub, SiDiscord, SiReddit } from "react-icons/si";
+import { SiGithub } from "react-icons/si";
 import { FaLinkedin } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import { resumeUrl, socials } from "@/data/content";
@@ -9,8 +9,6 @@ import { resumeUrl, socials } from "@/data/content";
 const socialIconMap: Record<string, IconType> = {
   SiGithub,
   FaLinkedin,
-  SiDiscord,
-  SiReddit,
 };
 
 const FORM_ENDPOINT = "https://formspree.io/f/xaewzlpo";
