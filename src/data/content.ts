@@ -31,12 +31,11 @@ export const projects: Project[] = [
     name: "Vertex Flow",
     tagline: "Your ML journey, automated",
     description:
-      "Final year project — a web platform that abstracts away AWS's ML infrastructure so students and small teams can upload a dataset, train a model, and deploy it as a live REST API without touching the AWS console. Orchestrates SageMaker training jobs, real-time metrics monitoring, model versioning, and one-click deployment through a Step Functions pipeline, with Amazon Bedrock integration for foundation model access.",
+      "Final year project — a web platform that takes a model from raw dataset to live predictions on AWS without touching the console. Users upload data, train on SageMaker through a Step Functions pipeline across eight model types (from XGBoost and K-means to ResNet and Hugging Face transformers), watch live training metrics, version models in a registry, and deploy them as keyed REST APIs. Also includes Bedrock chat, cost quotes with AWS Budgets alerts, and an MFA-protected admin console. All 12 modules are built and verified on live AWS, backed by 1,000+ automated tests.",
     categories: ["AI/ML", "Web"],
-    stack: ["React", "Tailwind CSS", "AWS Lambda", "SageMaker", "Step Functions", "Cognito", "DynamoDB", "Bedrock"],
-    links: [{ label: "GitHub", url: "https://github.com/Hussnain83/vertex-flow" }],
+    stack: ["React", "Tailwind CSS", "Express", "SageMaker", "Step Functions", "Lambda", "Cognito", "DynamoDB", "API Gateway", "Bedrock", "AWS CDK"],
+    links: [{ label: "GitHub", url: "https://github.com/Hussnain83/vertex-flow/tree/fyp-2-final-push" }],
     featured: true,
-    status: "in-development",
   },
   {
     id: "splitly",
