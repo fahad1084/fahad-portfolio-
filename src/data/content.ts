@@ -42,10 +42,13 @@ export const projects: Project[] = [
     name: "ApexStrategy AI",
     tagline: "F1 race strategy, lap by lap",
     description:
-      "An F1 race strategy simulator built on real timing data — 148 races and 163,000 laps from 2020 to 2026. A GRU neural network predicts the next lap time from a driver's recent laps (0.42 s mean error on unseen 2026 races, ahead of gradient boosting and simple baselines), and a strategy engine uses it to compare pit plans, search for the fastest one, and test safety-car what-ifs. Also includes lap-by-lap race replay on real circuit maps, multi-driver comparison, season reviews and strategy trends.",
+      "An F1 race strategy simulator built on real timing data — 148 races and 163,000 laps from 2020 to 2026. A GRU neural network predicts the next lap time from a driver's recent laps (0.42 s mean error on unseen 2026 races, ahead of gradient boosting and simple baselines), and a strategy engine uses it to compare pit plans, search for the fastest one, and test safety-car what-ifs. Also includes lap-by-lap race replay on real circuit maps, multi-driver comparison, season reviews and strategy trends. The live demo runs on a one-race sample of the data.",
     categories: ["AI/ML", "Web", "Data"],
-    stack: ["Python", "TensorFlow", "FastAPI", "scikit-learn", "React", "TypeScript", "Recharts", "SQLite", "FastF1"],
-    links: [{ label: "GitHub", url: "https://github.com/fahad1084/ApexStrategyAI" }],
+    stack: ["Python", "TensorFlow", "ONNX Runtime", "FastAPI", "scikit-learn", "React", "TypeScript", "Recharts", "SQLite", "FastF1"],
+    links: [
+      { label: "Live Demo", url: "https://apex-strategy-ai.vercel.app" },
+      { label: "GitHub", url: "https://github.com/fahad1084/ApexStrategyAI" },
+    ],
     featured: true,
   },
   {
