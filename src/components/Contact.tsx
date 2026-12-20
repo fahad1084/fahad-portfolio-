@@ -56,7 +56,7 @@ export default function Contact() {
             </h2>
             <p className="text-text-dim leading-relaxed mb-8">
               Open to freelance work, internships, and collaboration.
-              Fastest way to reach me is email — I usually reply within a
+              Fastest way to reach me is email. I usually reply within a
               day.
             </p>
 
@@ -94,7 +94,7 @@ export default function Contact() {
                 Message sent.
               </p>
               <p className="text-sm text-text-dim mb-6">
-                Thanks for reaching out — I&apos;ll get back to you soon.
+                Thanks for reaching out. I&apos;ll get back to you soon.
               </p>
               <button
                 onClick={() => setStatus("idle")}
@@ -144,7 +144,7 @@ export default function Contact() {
 
               {status === "error" && (
                 <p className="text-xs text-red-400">
-                  Something went wrong — please try again or email me
+                  Something went wrong. Please try again or email me
                   directly.
                 </p>
               )}
